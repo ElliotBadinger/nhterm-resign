@@ -1,0 +1,20 @@
+# Personal app data — contains shell history, sessions, keys. NEVER commit.
+nhterm-data-backup.tar
+*.tar
+# The 87 MB backup pulled from the device
+/sdcard/Download/nhterm-data-backup.tar
+
+# Decompiled output (regenerated, large) — opt in per-file if you want it tracked
+smali-*/
+java-*/
+build/patch.diff
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Private signing key — kept OUT of version control at ~/.local/share/nhterm-keys/
+nhterm-signing.jks
+*.jks
+*.keystore
+build/SIGNING_CERT.txt
